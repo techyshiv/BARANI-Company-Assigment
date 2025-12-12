@@ -1,0 +1,194 @@
+[
+  {
+    "P_DEVICE_ID": "2402lw105",
+    "P_APPLICATION_ID": "live-2020-10",
+    "P_DEV_EUI": "0004A30B010A9330",
+    "P_JOIN_EUI": "424152414E490000",
+    "P_DEV_ADDR": "2700BEF5",
+    "P_RECEIVED_AT": "2025-12-09T11:50:56.410576803Z",
+    "P_F_CNT": 343,
+    "P_F_PORT": 1,
+    "P_FRM_PAYLOAD": "roOwQAAUDlUviZQA",
+    "P_RX_METADATA": [
+      {
+        "gateway_ids": {
+          "gateway_id": "ttig-58a0cbfffe806c96",
+          "eui": "58A0CBFFFE806C96"
+        },
+        "time": "2025-12-09T11:50:56.134768009Z",
+        "timestamp": 3515683243,
+        "rssi": -73,
+        "channel_rssi": -73,
+        "snr": 9.25,
+        "uplink_token": "CiMKIQoVdHRpZy01OGEwY2JmZmZlODA2Yzk2EghYoMv//oBslhCro7SMDRoLCKCa4MkGEKyT0GEg+Ie0+KjgAg==",
+        "received_at": "2025-12-09T11:50:56.178494569Z"
+      }
+    ],
+    "P_BANDWIDTH_HZ": 125000,
+    "P_SPREADING_FACTOR": 7,
+    "P_CODING_RATE": null,
+    "P_FREQUENCY_HZ": "868300000",
+    "P_DECODER": null
+  },
+  {
+    "P_DEVICE_ID": "2408lw030",
+    "P_APPLICATION_ID": "live-2020-10",
+    "P_DEV_EUI": "0004A30B010C938C",
+    "P_JOIN_EUI": "424152414E490000",
+    "P_DEV_ADDR": "2700BEF1",
+    "P_RECEIVED_AT": "2025-12-09T11:21:08.196800328Z",
+    "P_F_CNT": 894,
+    "P_F_PORT": 1,
+    "P_FRM_PAYLOAD": "+oO4QAAOEM5ZjAsA",
+    "P_RX_METADATA": [
+      {
+        "gateway_ids": {
+          "gateway_id": "packetbroker"
+        },
+        "packet_broker": {
+          "message_id": "01KC1DFZ4NRR3CR7RXFYEVGN8T",
+          "forwarder_net_id": "000013",
+          "forwarder_tenant_id": "ttn",
+          "forwarder_cluster_id": "eu1.cloud.thethings.network",
+          "forwarder_gateway_eui": "58A0CBFFFE8056B3",
+          "forwarder_gateway_id": "jki-58a0cbfffe8056b3",
+          "home_network_net_id": "000013",
+          "home_network_tenant_id": "barani",
+          "home_network_cluster_id": "eu1.cloud.thethings.industries"
+        },
+        "time": "2025-12-09T11:21:07.930946111Z",
+        "rssi": -94,
+        "channel_rssi": -94,
+        "snr": 7.5,
+        "uplink_token": "CnsKazZG0GCdLI2FgAcpHND6f9rsfDdP/Rmyk8k2RBIIiDbzM6MXLxC9LBJnUqOaDISXfAmdWWG0uVVQeuyPcOyUGBmxo9Wc3Tw6DJCAZ4XghL7QCylUEqs6edx3DTMfozay+IyXk/3u2yoRXinMEgxAa7Q8G2R0NPB2rScaJwoDAAATEgN0dG4aG2V1MS5jbG91ZC50aGV0aGluZ3MubmV0d29yaw==",
+        "received_at": "2025-12-09T11:21:07.987303964Z"
+      }
+    ],
+    "P_BANDWIDTH_HZ": 125000,
+    "P_SPREADING_FACTOR": 7,
+    "P_CODING_RATE": null,
+    "P_FREQUENCY_HZ": "867700000",
+    "P_DECODER": null
+  },
+  {
+    "P_DEVICE_ID": "2308lw028",
+    "P_APPLICATION_ID": "live-2020-10",
+    "P_DEV_EUI": "0004A30B0100C171",
+    "P_JOIN_EUI": "424152414E490000",
+    "P_DEV_ADDR": "2700BE69",
+    "P_RECEIVED_AT": "2025-12-09T12:05:32.543189177Z",
+    "P_F_CNT": 79,
+    "P_F_PORT": 1,
+    "P_FRM_PAYLOAD": "/I6AsAxkIrJbhsYA",
+    "P_RX_METADATA": [
+      {
+        "gateway_ids": {
+          "gateway_id": "packetbroker"
+        },
+        "packet_broker": {
+          "message_id": "01KC1G191FAMN8KAZP5K9QD881",
+          "forwarder_net_id": "000013",
+          "forwarder_tenant_id": "ttn",
+          "forwarder_cluster_id": "eu1.cloud.thethings.network",
+          "forwarder_gateway_eui": "AFFE00CAFE00BEEF",
+          "forwarder_gateway_id": "eui-affe00cafe00beef",
+          "home_network_net_id": "000013",
+          "home_network_tenant_id": "barani",
+          "home_network_cluster_id": "eu1.cloud.thethings.industries"
+        },
+        "time": "2025-12-05T04:36:28.657211Z",
+        "rssi": -89,
+        "channel_rssi": -89,
+        "snr": 8.25,
+        "location": {
+          "latitude": 51.4976886824791,
+          "longitude": 8.16136486231699,
+          "altitude": 263
+        },
+        "uplink_token": "CnwKbBtThATXvMPT8AWdf4cYjLVJE47PGnpq7GMaNJDHEQ/NLtKPuSqJ7gTCUFuKLM+W0+WGFZ7GZ2hoY3KgofR4t6AcZgQXpaOcqycAxVGWkXsVEFKv3vvEk3marlTWAFdAR+UAnJvhiXb/lGF0EhIMZ4Ev4YuLb433pFwpGicKAwAAExIDdHRuGhtldTEuY2xvdWQudGhldGhpbmdzLm5ldHdvcms=",
+        "received_at": "2025-12-09T12:05:32.333341806Z"
+      }
+    ],
+    "P_BANDWIDTH_HZ": 125000,
+    "P_SPREADING_FACTOR": 7,
+    "P_CODING_RATE": null,
+    "P_FREQUENCY_HZ": "867700000",
+    "P_DECODER": null
+  },
+  {
+    "P_DEVICE_ID": "2402lw013",
+    "P_APPLICATION_ID": "live-2020-10",
+    "P_DEV_EUI": "0004A30B010A32A0",
+    "P_JOIN_EUI": "424152414E490000",
+    "P_DEV_ADDR": "2700BE69",
+    "P_RECEIVED_AT": "2025-12-09T11:04:59.500916487Z",
+    "P_F_CNT": 154,
+    "P_F_PORT": 1,
+    "P_FRM_PAYLOAD": "Y4XguBwOHspyjlkA",
+    "P_RX_METADATA": [
+      {
+        "gateway_ids": {
+          "gateway_id": "packetbroker"
+        },
+        "packet_broker": {
+          "message_id": "01KC1CJD4S6R35TH913F32ZS80",
+          "forwarder_net_id": "000013",
+          "forwarder_tenant_id": "ttn",
+          "forwarder_cluster_id": "eu1.cloud.thethings.network",
+          "forwarder_gateway_eui": "A84041FFFF1F6A88",
+          "forwarder_gateway_id": "rlp-neumuehle-001",
+          "home_network_net_id": "000013",
+          "home_network_tenant_id": "barani",
+          "home_network_cluster_id": "eu1.cloud.thethings.industries"
+        },
+        "time": "2025-12-09T11:04:59.248758Z",
+        "rssi": -34,
+        "channel_rssi": -34,
+        "snr": 10,
+        "location": {
+          "latitude": 49.5371748003837,
+          "longitude": 7.90031407689433,
+          "altitude": 450
+        },
+        "uplink_token": "CnUKZd0J0ww4yZDZ79lDy0zEGOpzG6T44IJaB0SQYYYY0IcSUmSY2ETdjuBabXk6p9roh8Vkz6XCRP4z65ejxtPkG1PbD05Tm5OWSPFwhwvILqZDYv6k0pT2QDckMMS6nLOVnFS9jbpSEgxye06mTfLARuDiKbwaJwoDAAATEgN0dG4aG2V1MS5jbG91ZC50aGV0aGluZ3MubmV0d29yaw==",
+        "received_at": "2025-12-09T11:04:59.285929241Z"
+      }
+    ],
+    "P_BANDWIDTH_HZ": 125000,
+    "P_SPREADING_FACTOR": 7,
+    "P_CODING_RATE": null,
+    "P_FREQUENCY_HZ": "867700000",
+    "P_DECODER": null
+  },
+  {
+    "P_DEVICE_ID": "2306lw066",
+    "P_APPLICATION_ID": "live-2020-10",
+    "P_DEV_EUI": "0004A30B0100DB8A",
+    "P_JOIN_EUI": "424152414E490000",
+    "P_DEV_ADDR": "2700BEBA",
+    "P_RECEIVED_AT": "2025-12-09T11:52:02.298736930Z",
+    "P_F_CNT": 27,
+    "P_F_PORT": 1,
+    "P_FRM_PAYLOAD": "EYRYqCgAHmdjVwUB",
+    "P_RX_METADATA": [
+      {
+        "gateway_ids": {
+          "gateway_id": "ttig-58a0cbfffe806bcd",
+          "eui": "58A0CBFFFE806BCD"
+        },
+        "time": "2025-12-09T11:52:02.048477888Z",
+        "timestamp": 1836942652,
+        "rssi": -106,
+        "channel_rssi": -106,
+        "snr": 2,
+        "uplink_token": "CiMKIQoVdHRpZy01OGEwY2JmZmZlODA2YmNkEghYoMv//oBrzRC8ivbrBhoLCOKa4MkGEJ76nywg4OTBkrusAw==",
+        "received_at": "2025-12-09T11:52:02.049701025Z"
+      }
+    ],
+    "P_BANDWIDTH_HZ": 125000,
+    "P_SPREADING_FACTOR": 11,
+    "P_CODING_RATE": null,
+    "P_FREQUENCY_HZ": "867300000",
+    "P_DECODER": null
+  }
+]
